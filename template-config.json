@@ -11,7 +11,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "ghcr.io/two-workspaces/nextcloud:01351a7"
+        "image": "ghcr.io/two-workspaces/nextcloud:d6bae08"
       },
       "variables": {
         "PORT": {
