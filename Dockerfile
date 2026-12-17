@@ -1,5 +1,5 @@
 # Nextcloud's official Apache image on the stable channel (the previous major's latest release).
-FROM nextcloud:34.0.5-apache
+FROM nextcloud:34.0.7-apache
 
 # The image installs itself on first boot from the POSTGRES_*, NEXTCLOUD_ADMIN_* and REDIS_* variables.
 # After the install, switch background jobs from AJAX (run only while someone has a page open) to cron,
